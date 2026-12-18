@@ -19,7 +19,7 @@ Python · Dash · Plotly Express · Pandas
 ## Getting Started
 
 ```bash
-git clone https://github.com/<your-username>/zomato-dashboard.git
+git clone https://github.com/Gift-the-glitch/zomato-dashboard.git
 cd zomato-dashboard
 pip install -r requirements.txt
 python app.py
